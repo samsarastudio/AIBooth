@@ -1,0 +1,131 @@
+.style-selection-screen {
+  width: 100vw;
+  height: 100vh;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem;
+}
+
+.style-selection-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.style-selection-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.style-section {
+  margin-bottom: 3rem;
+}
+
+.style-section-title {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.style-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.style-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  padding: 1rem;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: all 0.3s ease;
+  text-align: center;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.style-card-thumbnail {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 0.5rem;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.style-card:active {
+  transform: scale(0.95);
+}
+
+.style-card.selected {
+  background: rgba(255, 255, 255, 0.4);
+  border-color: #ffffff;
+  border-width: 3px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.style-card-name {
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.style-card-description {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.style-next-button {
+  display: block;
+  margin: 3rem auto 0;
+  padding: 1.5rem 4rem;
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: all 0.3s ease;
+  min-height: 60px;
+  min-width: 200px;
+}
+
+.style-next-button.enabled {
+  color: #667eea;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.style-next-button.enabled:active {
+  transform: scale(0.95);
+}
+
+.style-next-button.disabled {
+  color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.2);
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .style-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+  
+  .style-card {
+    padding: 1.5rem;
+    min-height: 100px;
+  }
+}

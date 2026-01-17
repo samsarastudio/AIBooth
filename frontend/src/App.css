@@ -1,0 +1,12 @@
+.app {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Allow scrolling when admin panel is shown */
+.app.admin-mode {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
